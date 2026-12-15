@@ -16,3 +16,4 @@ Analyser les résultats du Loto pour tenter de découvrir les combinaisons gagna
 3. Exécuter `renv::restore()` pour installer les dépendances.
 4. Lancer les scripts d'analyse.
 
+
